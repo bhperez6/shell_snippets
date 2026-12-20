@@ -1,0 +1,7 @@
+# shell_snippets (bhperez6) local ignores
+*.log
+.DS_Store
+coverage/
+.pytest_cache/
+node_modules/
+dist/
